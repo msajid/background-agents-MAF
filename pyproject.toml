@@ -16,7 +16,7 @@ classifiers = [
     "Programming Language :: Python :: 3.13",
 ]
 dependencies = [
-    "agent-framework-foundry>=1.14.0,<2",
+    "agent-framework-foundry>=1.14.0,<3",
     "azure-identity>=1.25,<2",
     "python-dotenv>=1,<2",
 ]
